@@ -1,17 +1,19 @@
 # Awesome AI for Delphi - MCP servers, AI coding tools and LLM libraries
 
 A curated list of AI tools for Delphi and Object Pascal developers: MCP servers, RAD Studio IDE plugins, Claude Code skills and agents, and libraries that call an LLM (OpenAI, Claude, Gemini, Mistral, DeepSeek or a local model) from your own Delphi program.
-Important note: small tools/libraries that have too few stars or no recent activity have not been added to this list.
+
+**Focus:** 
+
+Actively maintained projects (small tools/libraries that have too few stars or no recent activity have not been added to this list).
+Priority on open source, some have a source-available licence.   
+Commercial tools are listed separately and clearly marked. A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
 
 **What do you want to do?**
 
-- **Let an AI agent (Claude Code, Cursor, Codex) compile, debug, search or test your Delphi project:** see [MCP Servers for Delphi](#mcp-servers-for-delphi) and [Claude Code Skills & Agents for Delphi](#claude-code-skills--agents-for-delphi).
-- **Get AI help inside the Delphi IDE:** see [AI Plugins for the Delphi IDE (RAD Studio)](#ai-plugins-for-the-delphi-ide-rad-studio).
-- **Add AI to your own Delphi application:** see [LLM API Libraries for Delphi](#llm-api-libraries-for-delphi) and [AI Frameworks for Delphi](#ai-frameworks-for-delphi).
-- **Run an LLM offline, with no cloud and no API key:** see [Local / Offline LLMs in Delphi](#local--offline-llms-in-delphi).
-
-**Focus:** 
-Actively maintained projects. Most are open source, some have a source-available licence. Commercial tools are listed separately and clearly marked. A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
+- Let an AI agent (Claude Code, Cursor, Codex) compile, debug, search or test your Delphi project: see [MCP Servers for Delphi](#mcp-servers-for-delphi) and [Claude Code Skills & Agents for Delphi](#claude-code-skills--agents-for-delphi).
+- Get AI help inside the Delphi IDE: see [AI Plugins for the Delphi IDE (RAD Studio)](#ai-plugins-for-the-delphi-ide-rad-studio).
+- Add AI to your own Delphi application: see [LLM API Libraries for Delphi](#llm-api-libraries-for-delphi) and [AI Frameworks for Delphi](#ai-frameworks-for-delphi).
+- Run an LLM offline, with no cloud and no API key: see [Local / Offline LLMs in Delphi](#local--offline-llms-in-delphi).
 
 ---
 
