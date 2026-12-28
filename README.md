@@ -37,7 +37,6 @@ A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and
 - [AI Frameworks for Delphi](#ai-frameworks-for-delphi)
 - [Local / Offline LLMs in Delphi](#local--offline-llms-in-delphi)
 - [Machine Learning & Neural Networks](#machine-learning--neural-networks)
-- [ONNX & Model Inference](#onnx--model-inference)
 - [Image Generation](#image-generation)
 - [Community](#community)
 - [Commercial Tools](#commercial-tools)
@@ -179,20 +178,12 @@ Six agent skills that turn HTML/CSS, a screenshot or a written brief into native
 * [delphi-ai-skills](https://github.com/danieleteti/delphi-ai-skills).  
 Skills about the Delphi language, code smells, DMVCFramework, WebAPI and JSON-RPC, for Claude, Gemini, Cursor and Codex.  
 
-* [delphiskills](https://github.com/svanas/delphiskills).  
-Book-grounded skills for reviewing, writing, refactoring, testing and compiling Delphi 11+ code, for Claude Code or Codex.  
-`[Claude Code]`
-
 * [claude-delphi](https://github.com/gsut/claude-delphi).  
 Hooks, sub-agents and Python tools for safely refactoring and debugging legacy Delphi VCL and SQL code with Claude Code.  
 `[Claude Code]`
 
 * [delphi-spec-kit](https://github.com/delphicleancode/delphi-spec-kit).  
 Rules, skills and steering files for Delphi, ready for Claude Code, Cursor, GitHub Copilot, Gemini and Kiro.  
-
-* [claude-skills (vldg)](https://github.com/vldg/claude-skills).  
-One skill: publishes a Delphi component on TMS Smart Setup, DPM and GetIt.  
-`[Claude Code]`
 
 * [delphi-lookup](https://github.com/JavierusTk/delphi-lookup).  
 Fast Delphi symbol search for AI agents, from the command line. Its own LSP server gives Claude Code go-to-definition, hover and find references on `.pas` files. Delphi 12 or later.  
@@ -241,9 +232,6 @@ OpenAI client for Delphi and Lazarus. Covers most OpenAI API endpoints and needs
 
 * [DelphiGemini](https://github.com/MaxiDonkey/DelphiGemini).  
 Google Gemini wrapper. Chat, agents, embeddings, code execution, image/audio/video/PDF input, image and video generation, caching.  
-
-* [Gemini4Delphi](https://github.com/delmardelima/Gemini4Delphi).  
-Small VCL example program that calls the Gemini API. The main page is in Portuguese.  
 
 ### Mistral
 
@@ -332,25 +320,9 @@ LLM inference engine written in Delphi. Runs a GGUF model on the GPU through Vul
 
 *Classical ML, neural networks, and training frameworks.*
 
-* [TensorFlow.Delphi](https://github.com/Pigrecos/TensorFlow.Delphi).  
-TensorFlow and Keras binding, based on TensorFlow 2.11. It aims to cover the complete API, but is still a work in progress. No Python needed.  
-
 * [CAI NEURAL API](https://github.com/joaopauloschuler/neural-api).  
 Deep learning library in Pascal: train and run neural networks, from image classification to transformers. The current version is for Lazarus / Free Pascal. For Delphi, use the older [version 2.0.0](https://github.com/joaopauloschuler/neural-api/releases/tag/v2.0.0).  
 `[Lazarus]`
-
-* [TONNXRuntime](https://github.com/hshatti/TONNXRuntime).  
-Microsoft ONNX Runtime bindings for FreePascal and Delphi. Run pre-trained ONNX models. Has object detection examples (Faster R-CNN, YOLOv7).  
-`[Lazarus]`
-
----
-
-## ONNX & Model Inference
-
-*Run trained models locally via ONNX or other runtimes.*
-
-* [Delphi-YOLO-ONNX-RuntimeWrapper](https://github.com/SoftacomCompany/Delphi-YOLO-ONNX-RuntimeWrapper).  
-YOLO object detection via ONNX Runtime, for VCL and FMX applications. Has a video detection demo.  
 
 ---
 
@@ -365,22 +337,12 @@ Stability.ai wrapper. Image generation, video generation, 3D generation, editing
 Runs the FLUX2 and ZImage image models on your own PC, in pure Pascal with no external dependencies. Can also edit an existing image (FLUX2). Delphi 12 or later.  
 `[Lazarus]`
 
-* [DALL-E (HemulGM)](https://github.com/HemulGM/DALL-E).  
-DALL-E image generation client for Delphi.  
-
-* [Stable-Diffusion-Desktop-Client](https://github.com/FMXExpress/Stable-Diffusion-Desktop-Client).  
-FMX desktop client for Stable Diffusion, set up for Windows (macOS and Linux possible). Generates the images online through Replicate.com, so it needs an API key.  
-`[FMX]`
-
 ---
 
 ## Community
 
 * [Delphi-PRAXiS — AI & LLM discussions](https://en.delphipraxis.net/forum/43-ai-assisted-coding/).  
 Community forum. Search "Claude", "AI", or "LLM" for ongoing threads on integrating AI into Delphi development.  
-
-* [awesome-chatgpt (HemulGM)](https://github.com/HemulGM/awesome-chatgpt).  
-General (non-Delphi) curated list of ChatGPT resources, tools, and projects. Useful background reading.  
 
 
 ---
