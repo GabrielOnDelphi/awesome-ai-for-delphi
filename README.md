@@ -10,7 +10,7 @@ A curated list of AI tools for Delphi and Object Pascal developers: MCP servers,
 - **Run an LLM offline, with no cloud and no API key:** see [Local / Offline LLMs in Delphi](#local--offline-llms-in-delphi).
 
 **Focus:** 
-Open-source and actively maintained projects. Commercial tools are listed separately and clearly marked. A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
+Actively maintained projects. Most are open source, some have a source-available licence. Commercial tools are listed separately and clearly marked. A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
 
 ---
 
@@ -83,10 +83,6 @@ Hands the controls of your **running** VCL/FMX app to the AI. The AI clicks the 
 MCP server with a semantic index of a Delphi project group: references, callers, impact, rename, unit dependencies, compile. Pre-1.0.  
 `[Claude Code]`
 
-* [delphi-lookup](https://github.com/JavierusTk/delphi-lookup).  
-Fast Delphi symbol search for AI agents, from the command line. Its own LSP server gives Claude Code go-to-definition, hover and find references on `.pas` files. Delphi 12 or later.  
-`[Claude Code]`
-
 * [Delphi Debugger for VS Code and AI Agents](https://github.com/csm101/delphi-visual-studio-code-debugger).  
 Debugger for Win32 and Win64 programs that works without the RAD Studio IDE. The MCP server gives the AI 77 tools: breakpoints, stepping, local variables, expressions, code coverage and profiling. The same engine is also a VS Code debugger. Delphi 10.3 or later.  
 `[Claude Code]` `[VS Code]`
@@ -104,10 +100,6 @@ Lets the AI read and edit files that are not UTF-8, such as old Delphi units in 
 * [Lazarus MCP Assistant](https://github.com/tnt4brain/lazarus-mcp-assistant).  
 MCP server that runs inside the Lazarus IDE: 159 tools to read, edit, build and debug the open project. Not for Delphi.  
 `[Claude Code]` `[Lazarus]`
-
-* [AgentBuild for Delphi](https://github.com/GabrielOnDelphi/AgentBuild-for-Delphi).  
-MSBuild wrapper that gives Claude Code compact JSON compiler results instead of long build logs. Runs PreBuild/PostBuild events, adds source context to each error.  
-`[Claude Code]`
 
 * [mcp-delphi](https://github.com/flydev-fr/mcp-delphi).  
 MCP server that builds and cleans Delphi and Lazarus/FPC projects.  
@@ -196,6 +188,16 @@ Rules, skills and steering files for Delphi, ready for Claude Code, Cursor, GitH
 
 * [claude-skills (vldg)](https://github.com/vldg/claude-skills).  
 One skill: publishes a Delphi component on TMS Smart Setup, DPM and GetIt.  
+`[Claude Code]`
+
+* [delphi-lookup](https://github.com/JavierusTk/delphi-lookup).  
+Fast Delphi symbol search for AI agents, from the command line. Its own LSP server gives Claude Code go-to-definition, hover and find references on `.pas` files. Delphi 12 or later.  
+Source-available: MIT with Commons Clause (you may not sell it).  
+`[Claude Code]`
+
+* [AgentBuild for Delphi](https://github.com/GabrielOnDelphi/AgentBuild-for-Delphi).  
+MSBuild wrapper that gives Claude Code compact JSON compiler results instead of long build logs. Runs PreBuild/PostBuild events, adds source context to each error.  
+Source-available: MIT with Commons Clause (you may not sell it).  
 `[Claude Code]`
 
 ---
