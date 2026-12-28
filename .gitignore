@@ -82,4 +82,5 @@ modules/
 
 # Temporary files of Claude Code sessions
 Temp/
+ToDo/
 desktop.ini
