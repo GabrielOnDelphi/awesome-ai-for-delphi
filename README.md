@@ -1,6 +1,7 @@
 # Awesome AI for Delphi - MCP servers, AI coding tools and LLM libraries
 
 A curated list of AI tools for Delphi and Object Pascal developers: MCP servers, RAD Studio IDE plugins, Claude Code skills and agents, and libraries that call an LLM (OpenAI, Claude, Gemini, Mistral, DeepSeek or a local model) from your own Delphi program.
+Important note: small tools/libraries that have too few stars or no recent activity have not been added to this list.
 
 **What do you want to do?**
 
