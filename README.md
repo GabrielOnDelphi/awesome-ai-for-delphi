@@ -2,11 +2,12 @@
 
 A curated list of AI tools for Delphi and Object Pascal developers: MCP servers, RAD Studio IDE plugins, Claude Code skills and agents, and libraries that call an LLM (OpenAI, Claude, Gemini, Mistral, DeepSeek or a local model) from your own Delphi program.
 
-**Focus:** 
+**Focus on quality** 
 
-Actively maintained projects (small tools/libraries that have too few stars or no recent activity have not been added to this list).
-Priority on open source, some have a source-available licence.   
-Commercial tools are listed separately and clearly marked. A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
+Actively maintained projects (small tools/libraries that have too few stars or no recent activity have not been added to this list).  
+Priority on open source, some have a source-available license.   
+Commercial tools are listed separately and clearly marked.   
+A few entries also work with Lazarus / Free Pascal: look for the `[Lazarus]` and `[FPC]` tags.
 
 **What do you want to do?**
 
